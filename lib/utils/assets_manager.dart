@@ -8,4 +8,22 @@ class AssetsManager {
   static const String pageFour ="assets/images/page4.png";
   static const String pageFive ="assets/images/page5.png";
   static const String quranbg ="assets/images/quranbg.png";
+  static const String qurantab ="assets/images/quran_icon.png";
+  static const String hadethtab ="assets/images/hadeth_icon.png";
+  static const String sebhatab ="assets/images/sebha_icon.png";
+  static const String radiotab ="assets/images/radio_icon.png";
+  static const String timetab ="assets/images/time_icon.png";
+  static const String imageHeader ="assets/images/img_header.png";
+  static const String fieldIcon ="assets/images/text_field_icon.png";
+  static const String mostRecent ="assets/images/img_most_recent.png";
+  static const String surahNumberFrame ="assets/images/sura_number.png";
+  static const String leftCorner ="assets/images/img_left_corner.png";
+  static const String rightCorner ="assets/images/img_right_corner.png";
+  static const String bottomImg ="assets/images/img_bottom_decoration.png";
+  static const String suraDecoration ="assets/images/sura_decoration.png";
+  static const String radioBg ="assets/images/radioBg.png";
+  static const String sebhaBody ="assets/images/sebha.png";
+  static const String sebhaHead ="assets/images/sebha_head.png";
+  static const String sebhaBg ="assets/images/sebha_back_ground.png";
+  static const String hadethBg ="assets/images/hadeth_bg.png";
 }

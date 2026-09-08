@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:introduction_screen/introduction_screen.dart';
 import 'package:islami/utils/app_colors.dart';
+import 'package:islami/utils/app_fonts.dart';
 import 'package:islami/utils/app_routes.dart';
 import 'package:islami/utils/assets_manager.dart';
 import 'package:islami/widgets/intro_page_view.dart';
@@ -45,31 +46,18 @@ class IntroScreen extends StatelessWidget {
       ],
       done: Text(
         "Finish",
-        style: TextStyle(
-            color: AppColors.gold,
-                fontSize: 20,
-          fontWeight: FontWeight.bold
-        ),
+        style: AppFonts.bold20Gold(),
       ),
       onDone: () {
-        // Navigate to the next screen
         Navigator.pushReplacementNamed(context, AppRoutes.home);
       },
       dotsDecorator: DotsDecorator(activeColor: AppColors.gold),
       next: Text("Next",
-        style: TextStyle(
-            fontSize: 20,
-            fontWeight: FontWeight.bold,
-            color: AppColors.gold
-        ),
+        style: AppFonts.bold20Gold(),
       ),
       showBackButton: true,
       back: Text("Back",
-        style: TextStyle(
-            fontSize: 20,
-            fontWeight: FontWeight.bold,
-            color: AppColors.gold
-        ),
+        style: AppFonts.bold20Gold(),
       ),
 
     );

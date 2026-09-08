@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:introduction_screen/introduction_screen.dart';
+import 'package:islami/utils/app_fonts.dart';
 
 import '../utils/app_colors.dart';
 import '../utils/assets_manager.dart';
@@ -26,20 +27,12 @@ class IntroPageView {
           Text(
             upperText,
             textAlign: TextAlign.center,
-            style: TextStyle(
-                fontSize: 20,
-                fontWeight: FontWeight.bold,
-                color: AppColors.gold
-            ),
+            style: AppFonts.bold20Gold()
           ),
           Text(
             belowText,
             textAlign: TextAlign.center,
-            style: TextStyle(
-                fontSize: 20,
-                fontWeight: FontWeight.bold,
-                color: AppColors.gold
-            ),
+            style: AppFonts.bold20Gold()
           )
         ],
       ),
