@@ -106,7 +106,14 @@ class _HadethTabState extends State<HadethTab> {
                           color: AppColors.black,
                         ),
                         Expanded(
-                          child: Text(hadith.name, style: AppFonts.bold24Black()),
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text(
+                              hadith.name,
+                              style: AppFonts.bold24Black(),
+                              maxLines: 1,
+                            ),
+                          ),
                         ),
                         Image.asset(
                           AssetsManager.rightCorner,

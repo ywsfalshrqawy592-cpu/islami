@@ -32,12 +32,12 @@ class _SplashScreenState extends State<SplashScreen> {
             Spacer(),
             Image.asset(AssetsManager.splashlogo),
             Spacer(),
-            Container(
-              margin: EdgeInsets.only(bottom: height*0.04),
-                child: Image.asset(
-                    AssetsManager.branding
-                )
-            ),
+            // Container(
+            //   margin: EdgeInsets.only(bottom: height*0.04),
+            //     child: Image.asset(
+            //         AssetsManager.branding
+            //     )
+            // ),
           ],
         ),
       ),
