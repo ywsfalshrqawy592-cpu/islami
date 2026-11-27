@@ -30,7 +30,7 @@ class MostRecent extends StatelessWidget {
               context,
               AppRoutes.suraDetailsScreen,
               arguments: suraIndex,
-            ),
+            ), 
             child: Container(
               padding: EdgeInsets.symmetric(horizontal: width * 0.04),
               decoration: BoxDecoration(
